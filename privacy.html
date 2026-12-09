@@ -20,7 +20,7 @@
   <p class="meta">Effective Date: December 2026 · Contact: sparkzhang2025@outlook.com</p>
 
   <h2>1. Information Stored on Your Device</h2>
-  <p>Verdilo does not require account registration. Your saved plant profiles, custom care schedules, watering/fertilizing logs, recovery tasks, and plant photos are stored locally on your iPhone using Apple SwiftData (and optionally synced privately via your personal Apple iCloud account).</p>
+  <p>Verdilo does not require account registration. Your saved plant profiles, custom care schedules, watering/fertilizing logs, recovery tasks, and plant photos are stored locally on your iPhone using Apple SwiftData (and included in your personal Apple iCloud device backup if enabled in iOS Settings).</p>
 
   <h2>2. Photo Analysis & Third-Party Processing</h2>
   <p>When you actively tap to identify a plant or run an AI leaf checkup (only after your explicit consent), the selected photo and non-identifying plant environment inputs (such as soil feel, pot drainage, and room light level) are transmitted securely over encrypted HTTPS via our Cloudflare Workers proxy to third-party botanical recognition and cloud vision AI partners (including the Pl@ntNet recognition API and Alibaba Cloud Model Studio Qwen vision models) strictly to return species and care analysis to your device.</p>
@@ -29,7 +29,7 @@
   <h2>3. Camera, Photos & Notifications</h2>
   <ul>
     <li><strong>Camera:</strong> Used solely to capture plant photos and estimate ambient room brightness (Lux) locally on your device. Live camera frames from the Light Meter never leave your iPhone.</li>
-    <li><strong>Photo Library:</strong> Accessed only when you pick a specific photo for identification, checkup, or recovery comparison.</li>
+    <li><strong>Photo Library:</strong> Accessed only when you pick a specific photo for identification, checkup, or recovery comparison, or when you choose to save a plant care poster to your Photos.</li>
     <li><strong>Notifications:</strong> Watering and 14-day recovery reminders are scheduled locally on your device.</li>
   </ul>
 
