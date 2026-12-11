@@ -10,6 +10,13 @@
   p, li { color:#344038; font-size:15px; }
   .meta { color:var(--muted); font-size:13px; margin-bottom:20px; }
   .box { background:#EEF4F0; border-left:4px solid var(--accent); padding:14px 16px; border-radius:12px; margin:18px 0; }
+  .dl { display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; background:var(--forest); color:#fff; padding:20px 22px; border-radius:18px; margin:22px 0; }
+  .dl h2 { color:#fff; margin:0 0 6px; font-size:19px; }
+  .dl p { color:rgba(255,255,255,0.88); margin:0 0 12px; font-size:14px; }
+  .btn { display:inline-block; background:#fff; color:var(--forest); padding:10px 18px; border-radius:12px; font-weight:700; font-size:14px; text-decoration:none; }
+  .qr { background:#fff; padding:8px; border-radius:14px; text-align:center; }
+  .qr img { display:block; width:132px; height:132px; image-rendering:pixelated; }
+  .qr span { display:block; color:var(--forest); font-size:11px; font-weight:700; margin-top:4px; }
   .nav { margin-top:32px; padding-top:18px; border-top:1px solid #EAECE9; font-size:14px; display:flex; gap:18px; flex-wrap:wrap; }
   a { color:var(--accent); text-decoration:none; font-weight:600; }
   a:hover { text-decoration:underline; }
@@ -18,24 +25,19 @@
   <div class="brand">🌿 VERDILO</div>
   <h1>Privacy Policy</h1>
   <p class="meta">Effective Date: December 2026 · Contact: sparkzhang2025@outlook.com</p>
-
   <h2>1. Information Stored on Your Device</h2>
   <p>Verdilo does not require account registration. Your saved plant profiles, custom care schedules, watering/fertilizing logs, recovery tasks, and plant photos are stored locally on your iPhone using Apple SwiftData (and included in your personal Apple iCloud device backup if enabled in iOS Settings).</p>
-
-  <h2>2. Photo Analysis & Third-Party Processing</h2>
-  <p>When you actively tap to identify a plant or run an AI leaf checkup (only after your explicit consent), the selected photo and non-identifying plant environment inputs (such as soil feel, pot drainage, and room light level) are transmitted securely over encrypted HTTPS via our Cloudflare Workers proxy to third-party botanical recognition and cloud vision AI partners (including the Pl@ntNet recognition API and Alibaba Cloud Model Studio Qwen vision models) strictly to return species and care analysis to your device.</p>
-  <div class="box"><strong>Zero Server Photo Retention:</strong> Our proxy servers process requests in memory only and do not store, sell, or publish your personal photos or device identifiers.</div>
-
-  <h2>3. Camera, Photos & Notifications</h2>
+  <h2>2. Photo Analysis &amp; Processing</h2>
+  <p>When you actively tap to identify a plant or run an AI leaf checkup (only after your explicit consent), the selected photo and non-identifying plant environment inputs (such as soil feel, pot drainage, and room light level) are transmitted securely over encrypted HTTPS to our botanical recognition and vision AI care service strictly to return species and care analysis to your device.</p>
+  <div class="box"><strong>Zero Server Photo Retention:</strong> Requests are processed temporarily in memory only. We never store, sell, or publish your photos or device identifiers.</div>
+  <h2>3. Camera, Photos &amp; Notifications</h2>
   <ul>
     <li><strong>Camera:</strong> Used solely to capture plant photos and estimate ambient room brightness (Lux) locally on your device. Live camera frames from the Light Meter never leave your iPhone.</li>
     <li><strong>Photo Library:</strong> Accessed only when you pick a specific photo for identification, checkup, or recovery comparison, or when you choose to save a plant care poster to your Photos.</li>
     <li><strong>Notifications:</strong> Watering and 14-day recovery reminders are scheduled locally on your device.</li>
   </ul>
-
-  <h2>4. Subscriptions & Payments</h2>
+  <h2>4. Subscriptions &amp; Payments</h2>
   <p>All Verdilo Pro subscriptions are processed directly by Apple via the App Store. We never receive or store your credit card or Apple ID billing details.</p>
-
   <h2>5. Contact Us</h2>
   <p>If you have any questions about this Privacy Policy, email us at <a href="mailto:sparkzhang2025@outlook.com">sparkzhang2025@outlook.com</a>.</p>
   <div class="nav">
